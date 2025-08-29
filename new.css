@@ -1,0 +1,522 @@
+*{
+    font-family: serif;
+}
+.first{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+}
+.conclution{
+    display: none;
+}
+.first .a a{
+    text-decoration: none;
+    margin: 7px;
+    color: black;
+    font-family: sans-serif;
+}
+.second{
+    border: none;
+    width: 100%;
+    height: 700px;
+    background-image: url(oneimage.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;    
+}
+.fimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.fimg{
+    width: 200px;
+}
+
+.second .bone{
+    padding: 20px;
+    background-color: gray;
+    border: none;
+    border-radius: 9px;
+    width: 150px;
+    color: white;
+}
+.second p{
+    color: white;
+    font-size: 300%;
+    margin: 0px;
+    font-family: sans-serif;
+}
+.second{
+    display: flex;
+    flex-direction: column;
+    padding: 0px;
+    margin: 0px;
+    justify-content: center;
+    align-items: center;
+}
+#table img{
+    width: 100%;
+    height: 200%;
+    object-fit: contain;
+}
+.two{
+    width: 400px;
+}
+.three{
+    width: 500px;
+}
+.third{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    background-color: white;
+    gap: 30px;
+}
+.four button{
+    color: white;
+    background-color: rgb(35, 64, 67);
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}
+.our img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.our{
+    width: 50px;
+    height: 70px;
+}
+.nice{
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+    background-color: rgb(215, 220, 220);
+    margin-top: 30px;
+}
+.ootwo{
+    width: 100%;
+}
+.ootwo p{
+    color: gray;
+}
+.ooone{
+    background-color: rgb(215, 220, 220);
+    width: 300px;
+    display: flex;
+    padding: 20px;
+    gap: 10px
+}
+#nicetwo img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+#nicetwo{
+    width: 500px;
+}
+#niceone{
+    width: 400px;
+    color: gray;
+}
+#oothree{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+.bigone{
+    background-color: rgb(215, 220, 220);
+}
+.okeyone{
+    width: 500px;
+    background-color: rgb(167, 165, 180);
+    padding: 30px;
+    word-spacing: 5px;
+}
+.okeyone h1{
+    font-size: 300%;
+}
+.okeyone button{
+    background-color: powderblue;
+    padding: 24px;
+    border: none;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+}
+.okeytwo img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.okeytwo{
+    width: 550px;
+}
+.okey{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(167, 165, 180);
+    padding: 0px;
+}
+.all{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0px;
+    gap: 300px;
+    background-color: rgb(215, 220, 220);
+}
+.allone p{
+    font-size: 500%;
+    margin-bottom: 0px;
+}
+.mini{
+    display: flex;
+    justify-content: space-between;
+    margin: 4px 0px;
+    color: white;
+}
+.minitwo{
+    margin: 10px 0px;
+    color: grey;
+}
+.holder{
+    width: 100%;
+}
+span a{
+    text-decoration: none;
+    color: rgb(30, 128, 90);
+}
+.bigger{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+    padding: 60px;
+}
+.minitwo hr{
+    background-color: white;
+}
+.smaller img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.smaller{
+    width: 500px;
+}
+.home{
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+}
+.containing{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+}
+.oneoo{
+    font-size: 250%;
+    font-family: sans-serif;
+}
+.twooo{
+    font-size: 150%;
+    color: gray;
+}
+.almost{
+    background-color: rgb(30, 70, 87);
+}
+.almostimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.almostimg{
+    width: 400px;
+}
+.almostone img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.almostone{
+    width: 20px;
+    height: 20px;
+}
+.almosttwo{
+    display: flex;
+    gap: 5px;
+}
+.almostthree{
+    background-color: rgb(30, 70, 87);
+}
+.almostthree p{
+    color: gray;
+}
+.minetwoa a{
+    text-decoration: none;
+    color: gray;
+    font-family: sans-serif;
+}
+.almostlarge{
+    display: flex;
+    gap: 40px;
+}
+.minetwo{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.ude{
+    color: gray;
+    text-decoration: none;
+}
+.ude a{
+    color: gray;
+}
+.minethree{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.minethreea{
+    display: flex;
+    flex-direction: column;
+}
+.minethreea .olo a{
+    color: black;
+}
+.mine{
+    display: flex;
+    background-color: rgb(30, 70, 87);
+    gap: 300px;
+    padding: 80px;
+}
+.minej{
+    width: 85%;
+    height: 100px;
+    display: block;
+    margin: 0 auto;
+    background-color: rgb(30, 70, 87);;
+}
+.minej button{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(30, 70, 87);;
+    border-radius: 20px;
+    font-family: sans-serif;
+    color: wheat;
+}
+.mainmine{
+    background-color: rgb(30, 70, 87);
+    width: 100%;
+}
+@media only screen and (max-width: 350px) {
+    .third{
+        padding: 0px 0px;
+        margin: 0px 0px;
+        border: none;
+    }
+    .second p{
+        font-size: 170%;
+    }
+    #table{
+        width: 400px;
+        height: auto;
+        border: none;
+    }
+    .nice{
+        flex-direction: column;
+    }
+    .our{
+        width: 50px;
+        height: 70px;
+        margin-top: 15px;
+    }
+    .ooone .ootwo{
+        width: 250px;
+        font-size: 100%;
+    }
+    .ooone{
+        padding: 3px;
+    }
+}
+
+@media only screen and (max-width: 710px) {
+    .fimg{
+    display: none;    
+    }
+    .a{
+    display: none;
+    }
+    .continue{
+    display: none;
+    }
+    .conclution{
+    display: block;
+    background-color: white;
+    }
+    .second p{
+    display: none;
+    }
+    .ing{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    }
+    #fing img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    }
+    .bone{
+        display: none;
+    }
+    .third{
+        flex-direction: column;
+    }
+    #table{
+        width: 100%;
+    }
+    .nice{
+        flex-direction: column;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+    }
+    .ooone{
+        flex-direction: column;
+        width: 85%;
+    }
+    .bigone{
+        height: auto;
+    }
+    .our{
+        width: 100%;
+        height: auto;
+    }
+    #oothree{
+        flex-direction: column;
+    }
+    #nicetwo{
+        width: 85%;
+        display: block;
+        margin: 0 auto;
+    }
+    .two img{
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+    #table{
+        width: 70%;
+    }
+    .okeytwo{
+        display: none;
+    }
+    .okeyone h1{
+        font-size: 100%;
+    }
+    .okeyone{
+        margin: 0px 0px;
+    }
+    .all{
+        flex-direction: column;
+        gap: 0px;
+        padding: 0px;
+        margin-bottom: 10px;
+    }
+    .allone{
+        margin-bottom: 0px;
+    }
+    .allone pre{
+        margin-bottom: 0px;
+    }
+    .allone p{
+        margin: 10px 0px 0px 0px;
+    }
+    .smaller{
+        display: none;
+    }
+    .bigger{
+        margin: 15px;
+        width: 100%;
+    }
+    .holder{
+        width: 100%;
+    }
+    .home{
+        width: 100%;
+    }
+    .bigger{
+        width: 100%;
+    }
+    #niceone{
+        width: 100%;
+    }
+    .mine{
+        flex-direction: column;
+        gap: 10px;
+        padding: 0px;
+    }
+    .almostlarge{
+        flex-direction: column;
+        gap: 0px;
+        margin: 0px;
+        padding: 0px;
+    }
+    .minethree{
+        padding: 0px 0px;
+    }
+    .almostimg{
+        width: 100%;
+    }
+}
+/* ipad */
+@media only screen and (max-width: 1050px) {
+    .first{
+        gap: 50px;
+    }
+    .bigger{
+        width: 300px;
+    }
+    .mine{
+        padding: 20px;
+        gap: 200px;
+        margin-bottom: 90px;
+    }
+}
+@media only screen and (max-width: 900px) {
+    .smaller{
+        width: 350px;
+    }
+    .first{
+        gap: 10px;
+    }
+    .all{
+        gap: 200px;
+    }
+}
+@media only screen and (max-width: 1150px) {
+    .first{
+        gap: 200px;
+    }
+    .mine{
+        padding: 10px;
+    }
+    .mainmine{
+        width: 100%;
+    }
+}
